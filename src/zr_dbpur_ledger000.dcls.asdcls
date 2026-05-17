@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_DBPUR_LEDGER000'
+@MappingRole: true
+define role ZR_DBPUR_LEDGER000 {
+  grant select on ZR_DBPUR_LEDGER000
+  where TRUE;
+}

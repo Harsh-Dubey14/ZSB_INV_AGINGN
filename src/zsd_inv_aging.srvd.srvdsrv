@@ -1,0 +1,4 @@
+@EndUserText.label: 'Inventory Aging Report'
+define service ZSD_INV_AGING {
+  expose ZC_inv_ageing;
+}

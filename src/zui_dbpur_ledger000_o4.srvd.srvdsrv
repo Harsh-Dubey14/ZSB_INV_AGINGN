@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_DBPUR_LEDGER000'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_DBPUR_LEDGER000'
+  }
+}
+define service ZUI_DBPUR_LEDGER000_O4 provider contracts odata_v4_ui {
+  expose ZC_DBPUR_LEDGER000;
+}

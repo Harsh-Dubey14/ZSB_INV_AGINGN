@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_DBPUR_LEDGER000'
+@MappingRole: true
+define role ZC_DBPUR_LEDGER000 {
+  grant select on ZC_DBPUR_LEDGER000
+  where INHERITING CONDITIONS FROM ENTITY ZR_DBPUR_LEDGER000 REPLACING { ROOT WITH _BaseEntity };
+}
